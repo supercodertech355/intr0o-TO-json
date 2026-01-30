@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JSON</title>
+    </head>
+    <body>
+        <p id="result"></p>
+        <script>
+            var myOBJ = {name:'yajat',age:8,grade:4};
+            var myJSON = JSON.stringify(myOBJ);
+            var newOBJ = JSON.parse(myJSON);
+            document.getElementById("result").innerHTML = newOBJ.name;
+        </script>
+    </body>
+</html>

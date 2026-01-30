@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>async</title>
+    </head>
+    <body>
+        <p id="result"></p>
+        <script>
+            async function add(a,b){
+                var response = await a+b;
+                display(response);
+            }
+            function display(some){
+                document.getElementById("result").innerHTML = some
+            }
+            add(1236789,90876521);
+        </script>
+    </body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>promisees in javascript</title>
+    </head>
+    <body>
+        <p id="result"></p>
+        <script>
+            function display(sone){
+                document.getElementById("result").innerHTML = sone;
+            }
+            function sum(a,b){
+                var sum = a+b;
+                display(sum);
+            }
+            var mypromise = new Promise(function(resolve,reject){
+                var x = 0;
+                if(x==0){
+                    resolve("ok");
+                }else {
+                    reject("error");
+                }
+            });
+            mypromise.then(
+                function(value){sum(5,5);},
+                function (error){sum(error);}
+            );
+        </script>
+    </body>
+</html>
